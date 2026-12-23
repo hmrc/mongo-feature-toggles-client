@@ -3,7 +3,7 @@ import sbt.*
 
 private object BuildDependencies {
 
-  val hmrcMongoVersion          = "2.14.0"
+  val hmrcMongoVersion          = "2.15.0"
   val bootstrapVersion          = "10.10.0"
   private val internalAuthClientVersion = "4.4.0"
   private val collectionCompatVersion   = "2.14.0"
